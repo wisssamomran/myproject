@@ -1,0 +1,149 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA1-Digest: orFDoq3a6LwTIBl7v1CJ5DwgsZE=
+
+Name: lib/arm64-v8a/libNitroModules.so
+SHA1-Digest: cKH7w7t3fZ4dryrwvT6Ta9uw7w4=
+
+Name: lib/arm64-v8a/libNitroSound.so
+SHA1-Digest: bem1ScD4ZacE+uCY+7PApv/Tb/s=
+
+Name: lib/arm64-v8a/libVisionCamera.so
+SHA1-Digest: VWpLM+KxnHAnu6rHrOFTdNlxwYA=
+
+Name: lib/arm64-v8a/libandroidx.graphics.path.so
+SHA1-Digest: 18F/y0SzCm7+idQ2qhAqvlLgCKY=
+
+Name: lib/arm64-v8a/libanimation-decoder-gif.so
+SHA1-Digest: JT+RkZYNNR75SfUzMVsZb/mUyWE=
+
+Name: lib/arm64-v8a/libappmodules.so
+SHA1-Digest: 3FbuDJAuu0PZy/2HpxX1EPovcCM=
+
+Name: lib/arm64-v8a/libavcodec.so
+SHA1-Digest: 01kQW5FJRzSKF57ylstMloa3iYA=
+
+Name: lib/arm64-v8a/libavformat.so
+SHA1-Digest: t3vEejfwI63+49JwFwVDvu9F++0=
+
+Name: lib/arm64-v8a/libavif_android.so
+SHA1-Digest: C7XUiXOd+QNs8mOyFAdgW71gF+w=
+
+Name: lib/arm64-v8a/libavutil.so
+SHA1-Digest: +2v49BkTPD3rujP8KfAqZiJvCcc=
+
+Name: lib/arm64-v8a/libc++_shared.so
+SHA1-Digest: ygmiIpiV4sbhWoUW/tzi9ywXrb4=
+
+Name: lib/arm64-v8a/libcrashlytics-common.so
+SHA1-Digest: xU9JA4rcDgayOrNYXO2AWOzR/Po=
+
+Name: lib/arm64-v8a/libcrashlytics-handler.so
+SHA1-Digest: Ho6Rfre9QViW110FkNmtSIWS0jQ=
+
+Name: lib/arm64-v8a/libcrashlytics-trampoline.so
+SHA1-Digest: CvGEssSchhYidW7r6diAlnnvMYk=
+
+Name: lib/arm64-v8a/libcrashlytics.so
+SHA1-Digest: ipE49GWonUJynYXiydtaxI8fjCU=
+
+Name: lib/arm64-v8a/libdatastore_shared_counter.so
+SHA1-Digest: CV4WlQQMDBlkJLNYR0xKgZjKOsk=
+
+Name: lib/arm64-v8a/libexpo-modules-core.so
+SHA1-Digest: p22NH2K5xKY6mKYbp1AusOhBLE0=
+
+Name: lib/arm64-v8a/libfbjni.so
+SHA1-Digest: 3hDzGuVJ7LFnggM3ryQNM1uuhSk=
+
+Name: lib/arm64-v8a/libgesturehandler.so
+SHA1-Digest: Uxm/QGMcAnzo7EJ6ui9b2RO37Ys=
+
+Name: lib/arm64-v8a/libgifimage.so
+SHA1-Digest: 0B5rGcuXByKFMk4P1BQvS1o32yo=
+
+Name: lib/arm64-v8a/libglide-webp.so
+SHA1-Digest: IZ5TyZiN845m5J6qXVIrGmwBoi4=
+
+Name: lib/arm64-v8a/libhermes.so
+SHA1-Digest: vd4T+rmgNib4gueGLXqm5sA1i5s=
+
+Name: lib/arm64-v8a/libhermestooling.so
+SHA1-Digest: uRkRvxjZeIfN/shfRfZwF86CyiY=
+
+Name: lib/arm64-v8a/libimage_processing_util_jni.so
+SHA1-Digest: fc4eYgyWOac12kgHWnV0RDA9PIM=
+
+Name: lib/arm64-v8a/libimagepipeline.so
+SHA1-Digest: LtlfqFTkjPFfgZe+mTUtJxWlMmw=
+
+Name: lib/arm64-v8a/libjsi.so
+SHA1-Digest: IfKI4S5SGuwFHSIYXLvW5iPQ48Y=
+
+Name: lib/arm64-v8a/libnative-filters.so
+SHA1-Digest: Ob2fvlKeyLd/Lb9WyFFazB6717o=
+
+Name: lib/arm64-v8a/libnative-imagetranscoder.so
+SHA1-Digest: rSKsbS6I7fI7WOGrLI/Agc1ZveQ=
+
+Name: lib/arm64-v8a/liboboe.so
+SHA1-Digest: Bcm2o+uBvnmznpqTOVXiJs3oPgQ=
+
+Name: lib/arm64-v8a/libpdfium.so
+SHA1-Digest: Gdmq8z4v1QtPQfdJYhn4sb3id+M=
+
+Name: lib/arm64-v8a/libpdfiumandroid.so
+SHA1-Digest: 1MWkg1U5lm2OwrbhzGi9TfFahQs=
+
+Name: lib/arm64-v8a/libreact-native-audio-api.so
+SHA1-Digest: FHYMU07qQSQl9BIkS3+eSq6DjDk=
+
+Name: lib/arm64-v8a/libreact_codegen_RNCSlider.so
+SHA1-Digest: BwM5SLqxSHT/soqMLABfDZVLhfQ=
+
+Name: lib/arm64-v8a/libreact_codegen_rnscreens.so
+SHA1-Digest: 0BBTEigcNSszt27k33fsmSVdBsk=
+
+Name: lib/arm64-v8a/libreact_codegen_rnsvg.so
+SHA1-Digest: pYuu5TzyXWKWTk5QQYN6E0MqWis=
+
+Name: lib/arm64-v8a/libreact_codegen_safeareacontext.so
+SHA1-Digest: HNxT/rkI3D1fNx+UEkPoSMeccOk=
+
+Name: lib/arm64-v8a/libreactnative.so
+SHA1-Digest: 9p2R7iOG/9pOSAWArqIt6HJlOdQ=
+
+Name: lib/arm64-v8a/libreanimated.so
+SHA1-Digest: FDMsNR5eHB/JRw9r+cj9JUfjpzk=
+
+Name: lib/arm64-v8a/librnscreens.so
+SHA1-Digest: 4CUGznE1lasAmQE48GcbVDIChXk=
+
+Name: lib/arm64-v8a/libsentry-android.so
+SHA1-Digest: oeN5dp6ocs2RgevrU/Ky5SPg7A8=
+
+Name: lib/arm64-v8a/libsentry.so
+SHA1-Digest: VsS1QVK4tqMfEAMiyDG8fMZfYA0=
+
+Name: lib/arm64-v8a/libsigner.so
+SHA1-Digest: fzlNAvgKLJPBx1S/2LZkLzkm1Pc=
+
+Name: lib/arm64-v8a/libstatic-webp.so
+SHA1-Digest: aykjWneE36Wbb4xBjh8kdzMR4i0=
+
+Name: lib/arm64-v8a/libswresample.so
+SHA1-Digest: NiI8fLaf+8MZew3JYzpcmQTmI8s=
+
+Name: lib/arm64-v8a/libtoolChecker.so
+SHA1-Digest: UI20TH8CXzUMLN5X5qiCltiR8DU=
+
+Name: lib/arm64-v8a/libucrop.so
+SHA1-Digest: 536r4rWRW11icQroE8pjsHoAkMA=
+
+Name: lib/arm64-v8a/libworklets.so
+SHA1-Digest: ClUpvif/MMzXIQtmMCYQHXyz54I=
+
+Name: stamp-cert-sha256
+SHA1-Digest: 5vTkm69vqAbusD/fho7oWwc7j+I=
+

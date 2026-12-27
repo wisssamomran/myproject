@@ -1,0 +1,8 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA1-Digest: rzXO6Th5N+iQLb0QyA70cMoXiZc=
+
+Name: classes.dex
+SHA1-Digest: 6z+i3nvnA++RywQaLbWLOHNyBjI=
+
