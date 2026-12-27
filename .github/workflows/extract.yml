@@ -1,6 +1,9 @@
 name: Extract ZIP Files
 
-on: push
+on:
+push:
+branches:
+- main
 
 permissions:
 contents: write
